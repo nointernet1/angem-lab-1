@@ -311,4 +311,5 @@ g++ -std=c++17 -Iinclude main.cpp src/Grid.cpp src/Input.cpp src/Line.cpp src/Po
 .\main.exe
 ```
 #   a n g e m - l a b - 1  
+ #   a n g e m - l a b - 1  
  
